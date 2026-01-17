@@ -1,2 +1,12 @@
-# week1-portfolio
-A responsive personal portfolio website showcasing skills, projects, education, certifications, and contact information. Built using HTML5, CSS3, and JavaScript following modern web design principles.
+# Mahammad Irshad Portfolio
+
+Responsive personal portfolio website built using HTML, CSS, and JavaScript.
+
+## Features
+- Responsive design
+- Resume-based content
+- Mobile navigation
+- Clean UI
+
+## Run Instructions
+Open index.html using Live Server in VS Code.

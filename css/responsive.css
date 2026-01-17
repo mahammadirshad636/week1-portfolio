@@ -1,0 +1,47 @@
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: var(--dark);
+        position: absolute;
+        top: 30px;
+        right: 0;
+        width: 100%;
+        padding: 1rem;
+    }
+
+        .nav-links.active {
+            display: flex;
+        }
+
+    .burger {
+        display: block;
+        background: none;
+        border: none;
+    }
+
+        .burger span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 5px 0;
+        }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+
+    .skills-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        max-width: 100%;
+    }
+}
